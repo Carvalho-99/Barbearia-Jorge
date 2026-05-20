@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jorge Fernandes — Central Barber Studio · Botucatu</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-brand">
+    <i class="fas fa-cut"></i>
+    <span>Central Barber Studio</span>
+  </a>
+  <ul id="nav-menu">
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#contato">Contato</a></li>
+    <li><a href="#agendar" class="nav-cta">Agendar</a></li>
+  </ul>
+  <button id="nav-toggle" class="nav-toggle" aria-label="Menu">
+    <i class="fas fa-bars"></i>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-video-wrap">
+    <div class="loader" id="loader"></div>
+    <video autoplay muted loop playsinline id="video-bg">
+      <source src="capa1.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-line"></span>
+      <span>Botucatu &middot; SP</span>
+      <span class="hero-badge-line"></span>
+    </div>
+    <h1 class="hero-title">
+      <span class="ht-top">Central</span>
+      <span class="ht-main">Barber</span>
+      <span class="ht-bot">Studio</span>
+    </h1>
+    <p class="hero-tagline">Precisão &nbsp;&middot;&nbsp; Estilo &nbsp;&middot;&nbsp; Identidade</p>
+    <div class="hero-actions">
+      <a href="#agendar" class="btn-gold"><i class="fas fa-calendar-alt"></i> Agendar Corte</a>
+      <a href="#galeria" class="btn-outline"><i class="fas fa-images"></i> Ver Trabalhos</a>
+    </div>
+  </div>
+  <div class="scroll-down" onclick="scrollDown()">
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- FAIXA DESTAQUE -->
+<div class="faixa">
+  <span><i class="fas fa-cut"></i> Corte Profissional</span>
+  <span><i class="fas fa-star"></i> Barba Modelada</span>
+  <span><i class="fas fa-map-marker-alt"></i> Centro de Botucatu</span>
+  <span><i class="fas fa-calendar-check"></i> Agendamento Online</span>
+</div>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="servicos">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-label">O que oferecemos</span>
+      <h2>Serviços</h2>
+      <div class="divisor"></div>
+    </div>
+    <div class="servicos-grid">
+
+      <div class="servico-card">
+        <div class="servico-num">01</div>
+        <i class="fas fa-cut servico-icon"></i>
+        <h3>Corte</h3>
+        <p>Na tesoura ou na máquina — do clássico ao moderno. Acabamento rigoroso em cada detalhe.</p>
+      </div>
+
+      <div class="servico-card featured">
+        <div class="servico-num">02</div>
+        <i class="fas fa-star servico-icon"></i>
+        <h3>Corte + Barba</h3>
+        <p>O combo completo. Visual do zero ao arremate com navalha quente.</p>
+        <span class="badge">Mais pedido</span>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-num">03</div>
+        <i class="fas fa-user-tie servico-icon"></i>
+        <h3>Barba</h3>
+        <p>Modelagem e definição com navalha. Cuidado e técnica na medida certa.</p>
+      </div>
+
+      <div class="servico-card">
+        <div class="servico-num">04</div>
+        <i class="fas fa-eye servico-icon"></i>
+        <h3>Sobrancelha</h3>
+        <p>Alinhamento profissional. Rosto mais marcado, olhar mais forte.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE O BARBEIRO -->
+<section id="sobre" class="sobre">
+  <div class="container sobre-inner">
+    <div class="sobre-foto">
+      <img src="foto5.jpeg" alt="Trabalho do Jorge Fernandes" />
+      <div class="sobre-foto-tag"><i class="fas fa-cut"></i> Jorge Fernandes</div>
+    </div>
+    <div class="sobre-texto">
+      <span class="sec-label">Quem faz</span>
+      <h2>Jorge<br>Fernandes</h2>
+      <div class="divisor" style="margin: 0 0 28px;"></div>
+      <p class="sobre-desc">
+        Barbeiro profissional com paixão pelo que faz. Cada cliente sai com o estilo que combina com ele — nada mais, nada menos.
+      </p>
+      <p class="sobre-desc">
+        Atendimento personalizado, técnica apurada e o cuidado que o seu visual merece. Localizado no centro de Botucatu, com agendamento fácil pelo app.
+      </p>
+      <div class="sobre-contatos">
+        <a href="https://www.instagram.com/jorge_fernandesbr" target="_blank" class="sobre-link instagram">
+          <i class="fab fa-instagram"></i> @jorge_fernandesbr
+        </a>
+        <a href="https://wa.me/5514996292467" target="_blank" class="sobre-link whatsapp">
+          <i class="fab fa-whatsapp"></i> (14) 99629-2467
+        </a>
+      </div>
+      <a href="#agendar" class="btn-gold" style="margin-top: 36px; display:inline-block;">Agendar Agora</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" class="galeria">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-label">Trabalhos recentes</span>
+      <h2>Galeria</h2>
+      <div class="divisor"></div>
+    </div>
+  </div>
+  <div class="galeria-grid">
+    <a href="#lb1"  class="galeria-item"><img src="foto1.jpeg"  alt="Corte 1"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb2"  class="galeria-item"><img src="foto2.jpeg"  alt="Corte 2"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb3"  class="galeria-item"><img src="foto3.jpeg"  alt="Corte 3"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb4"  class="galeria-item"><img src="foto4.jpeg"  alt="Corte 4"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb5"  class="galeria-item"><img src="foto6.jpeg"  alt="Corte 5"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb6"  class="galeria-item"><img src="foto7.jpeg"  alt="Corte 6"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb7"  class="galeria-item"><img src="foto8.jpeg"  alt="Corte 7"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb8"  class="galeria-item"><img src="foto9.jpeg"  alt="Corte 8"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb9"  class="galeria-item"><img src="foto10.jpeg" alt="Corte 9"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb10" class="galeria-item"><img src="foto11.jpeg" alt="Corte 10"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+    <a href="#lb11" class="galeria-item"><img src="foto12.jpeg" alt="Corte 11"><div class="galeria-hover"><i class="fas fa-search-plus"></i></div></a>
+  </div>
+</section>
+
+<!-- AGENDAMENTO CTA -->
+<section id="agendar" class="agendar">
+  <div class="agendar-bg"></div>
+  <div class="container agendar-inner">
+    <p class="sec-label" style="color:#000; opacity:.6;">Reserve seu horário</p>
+    <h2>Pronto para<br>um novo visual?</h2>
+    <p>Agende online em segundos. Sem filas, sem espera.</p>
+    <a href="https://chat.inbarberapp.com/?id=32f200e5-f181-44e3-959c-3cfe1b4ca78e" target="_blank" class="btn-dark">
+      <i class="fas fa-calendar-alt"></i> Agendar com Jorge
+    </a>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contato">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-label">Fale conosco</span>
+      <h2>Contato</h2>
+      <div class="divisor"></div>
+    </div>
+    <div class="contato-cards">
+      <div class="contato-card">
+        <i class="fas fa-phone-alt"></i>
+        <strong>Telefone</strong>
+        <p>(14) 99629-2467</p>
+      </div>
+      <div class="contato-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <strong>Endereço</strong>
+        <p>Rua Curuzu, 985<br>Centro &mdash; Botucatu/SP</p>
+      </div>
+      <div class="contato-card">
+        <i class="fas fa-clock"></i>
+        <strong>Horário</strong>
+        <p>Seg a Sáb<br>Consulte disponibilidade</p>
+      </div>
+    </div>
+    <div class="redes">
+      <a href="https://wa.me/5514996292467" target="_blank" class="rede-btn wp">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="https://www.instagram.com/jorge_fernandesbr" target="_blank" class="rede-btn ig">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <i class="fas fa-cut"></i>
+    <span>Central Barber Studio</span>
+  </div>
+  <p>Rua Curuzu, 985 &mdash; Centro, Botucatu &middot; SP</p>
+  <p class="footer-copy">&copy; 2025 Central Barber Studio. Todos os direitos reservados.</p>
+</footer>
+
+<!-- LIGHTBOXES -->
+<div id="lb1"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto1.jpeg"  alt=""></div>
+<div id="lb2"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto2.jpeg"  alt=""></div>
+<div id="lb3"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto3.jpeg"  alt=""></div>
+<div id="lb4"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto4.jpeg"  alt=""></div>
+<div id="lb5"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto6.jpeg"  alt=""></div>
+<div id="lb6"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto7.jpeg"  alt=""></div>
+<div id="lb7"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto8.jpeg"  alt=""></div>
+<div id="lb8"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto9.jpeg"  alt=""></div>
+<div id="lb9"  class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto10.jpeg" alt=""></div>
+<div id="lb10" class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto11.jpeg" alt=""></div>
+<div id="lb11" class="lightbox"><a href="#galeria" class="lb-close">&times;</a><img src="foto12.jpeg" alt=""></div>
+
+<button id="btn-topo" title="Voltar ao topo">&#8679;</button>
+<script src="script.js"></script>
+</body>
+</html>
